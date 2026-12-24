@@ -9,6 +9,7 @@ Port of Worms 3D (PS2) for PSVita through a custom static recompiler.
 - 960x544 internal resolution with MSAA 4x.
 - Up to 60 FPS with optional framelock at 30 (Enabled by default)
 - True widescreen support (Enabled by default).
+- Possibility to invert Y axis.
 
 ## Special Controls
 
@@ -26,6 +27,12 @@ Port of Worms 3D (PS2) for PSVita through a custom static recompiler.
   - Copy the resulting `movies` folder in `ux0:data/worms3d`.
 
 ## Changelog
+
+### v.1.0.1
+
+- Added two new settings in the options menu: `Invert Y Axis (Aim)` for the first person view and `Invert Y Axis (Movement)` for the third person camera.
+- Fixed a bug causing some lighting bugs under certain camera angulations.
+- Fixed a bug causing some models to flicker due to incorrect frame interpolation across mid-frames.
 
 ### v.1.0
 
