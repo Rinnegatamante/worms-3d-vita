@@ -7,7 +7,7 @@ Port of Worms 3D (PS2) for PSVita through a custom static recompiler.
 ## Features
 
 - 960x544 internal resolution with MSAA 4x.
-- Up to 60 FPS with optional framelock at 30 (Enabled by default)
+- Up to 60 FPS with optional framelock at 30 (Disabled by default)
 - True widescreen support (Enabled by default).
 - Possibility to invert Y axis.
 
@@ -27,6 +27,16 @@ Port of Worms 3D (PS2) for PSVita through a custom static recompiler.
   - Copy the resulting `movies` folder in `ux0:data/worms3d`.
 
 ## Changelog
+
+### v.1.1
+
+- Reduced CPU workload across the game by approximately 20%. This results in better framerate.
+- Made so that with uncapped framerate, the game runs at variable refresh rate instead of locking at V-Sync intervals.
+- The 30 FPS framecap is now disabled by default.
+- Added a new option to disable the rear touchpad for those having ghost inputs with it.
+- Fixed a bug causing some HUD elements to occasionally flicker.
+- Fixed a bug causing some 3D models to occasionally flicker.
+- Fixed a bug that rarely caused some sfx to get stuck permanently in the audio playback.
 
 ### v.1.0.1
 
